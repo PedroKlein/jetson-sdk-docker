@@ -1,0 +1,3 @@
+# Ignore the ext4 workspace image
+jetson-workspace.img
+jetson-workspace/
